@@ -143,4 +143,5 @@ print(f"Slice times: {slice_times}")
 ---
 
 **License:** [MIT](https://spdx.org/licenses/MIT.html)
+
 **Maintained by:** The open-dicom community
